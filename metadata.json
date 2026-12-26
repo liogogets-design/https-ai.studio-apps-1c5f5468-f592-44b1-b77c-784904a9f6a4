@@ -1,0 +1,8 @@
+{
+  "name": "FrameLocker",
+  "description": "Studio gear and equipment lending system for browsing cameras and kits, booking conflict-free date ranges, and logging check-in condition notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
